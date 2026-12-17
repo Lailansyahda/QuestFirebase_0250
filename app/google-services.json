@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "764725736204",
+    "project_id": "kotlinfirebase-4ba59",
+    "storage_bucket": "kotlinfirebase-4ba59.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:764725736204:android:2a3b3273c08c79b04f0f29",
+        "android_client_info": {
+          "package_name": "com.example.meet14"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUOEsK34kHsimQk9i3OcqPJgpuhHIAH-g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
