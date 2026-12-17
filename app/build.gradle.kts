@@ -46,6 +46,8 @@ dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
 
+    implementation(libs.androidx.material.icons.extended)
+
     //firebase
     implementation(platform(libs.firebase.bom))
     implementation(libs.firebase.firestore)
