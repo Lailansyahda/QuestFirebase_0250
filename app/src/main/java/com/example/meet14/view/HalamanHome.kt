@@ -45,6 +45,7 @@ import com.example.meet14.viewmodel.StatusUiSiswa
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun HomeScreen(
+    //edit 1.1 : tambahkan parameter navigateToItemEntry
     navigateToItemEntry: () -> Unit,
     onDetailClick: (Int) -> Unit,
     modifier: Modifier = Modifier,
